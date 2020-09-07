@@ -16,7 +16,7 @@ Welcome to the Minecraftia-BD-Theme wiki!
 
 **Q:** What else do you do?
 
-**A:** I sometimes make Youtube Videos, Minecraft Servers, Modpacks, and Much More!
+**A:** I sometimes make [Youtube Videos](https://www.youtube.com/channel/UC4lWFqW-lvASxK4Jo7iXCoQ?view_as=subscriber), Host Minecraft Servers, [Modpacks](https://www.curseforge.com/members/zane_dragonborn/projects), and Much More!
 
 ***
 
@@ -28,7 +28,7 @@ Welcome to the Minecraftia-BD-Theme wiki!
 
 **Q:** My question isn't here! Where can I ask? 
 
-**A:** If your question hasn't been answered You can either DM me, "@" me in my Server, or Visit the [Issues](https://github.com/ZaneDragonBorn/Minecraftia-BD-Theme/issues) Tab on my Page! Though I would prefer it if you Created an issue there for Ease of Access!
+**A:** If your question hasn't been answered You can either DM me, "@" me in my Server or Visit the [Issues](https://github.com/ZaneDragonBorn/Minecraftia-BD-Theme/issues) Tab on my Page! Though I would prefer it if you Created an issue there for Ease of Access!
 
 ***
 
