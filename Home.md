@@ -28,7 +28,7 @@ Welcome to the Minecraftia-BD-Theme wiki!
 
 **Q:** My question isn't here! Where can I ask? 
 
-**A:** If your question hasn't been answered You can either DM me, "@" me in my Server or Visit the [Issues](https://github.com/ZaneDragonBorn/Minecraftia-BD-Theme/issues) Tab on my Page! Though I would prefer it if you Created an issue there for Ease of Access!
+**A:** If your question hasn't been answered You can either DM me, "@" me in my [Server](https://discord.gg/uxFaf9H), or Visit the [Issues](https://github.com/ZaneDragonBorn/Minecraftia-BD-Theme/issues) Tab on my Page! Though I would prefer it if you Created an issue there for Ease of Access!
 
 ***
 
