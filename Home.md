@@ -10,7 +10,7 @@ Welcome to the Minecraftia-BD-Theme wiki!
 
 **Q:** How did you make this?
 
-**A:** I used the Theme generator from DevilBro's Theme [Theme Repo](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ThemeRepo) Plugin. And used the Clear Vision Generator Theme.
+**A:** I used the Theme generator from DevilBro's [Theme Repo](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ThemeRepo) Plugin. And used the Clear Vision Generator Theme.
 
 ***
 
