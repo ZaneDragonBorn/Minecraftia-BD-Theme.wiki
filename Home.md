@@ -4,7 +4,7 @@ Welcome to the Minecraftia-BD-Theme wiki!
 
 **Q:** Hey, I Have experienced a Bug with your Theme. Where can I send Bug Reports?
 
-**A:** Thanks for Asking! As of right now, you can send me a Private DM at "Zane DragonBorn#6037" or "@" me in the general Chat on my [Discord Server](https://discord.gg/uxFaf9H). 
+**A:** Thanks for Asking! As of right now, you can send me a Private DM at "Zane DragonBorn#6037", "@" me in the general Chat on my [Discord Server](https://discord.gg/uxFaf9H), or create an Issue in the [Issues Tab](https://github.com/ZaneDragonBorn/Minecraftia-BD-Theme/issues) on my Page. 
 
 ***
 
